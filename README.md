@@ -1,7 +1,7 @@
 # 💫 Hi 👋, I'm Chetan Chavan
 **An Aspiring Data Analyst || from India**
 
-- 🔭 **I’m currently working on:** Blinkit Data Analysis
+- 🔭 **I’m currently working on:**  Blinkit-Quick-Commerce-Analytics-Outlet-Product-Trends
 - 🌱 **I’m currently learning:** Python, SQL, Power BI & MS-Excel
 - ⚡ **Fun fact:** Learning data analytics feels less like work and more like solving mysteries every day
 
